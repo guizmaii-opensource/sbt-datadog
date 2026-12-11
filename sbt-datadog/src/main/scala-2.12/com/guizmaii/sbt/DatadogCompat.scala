@@ -1,6 +1,6 @@
 package com.guizmaii.sbt
 
-import com.typesafe.sbt.packager.PluginCompat
+import sbtcompat.PluginCompat
 import java.io.File
 import xsbti.FileConverter
 
