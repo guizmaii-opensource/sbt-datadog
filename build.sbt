@@ -45,7 +45,7 @@ lazy val `sbt-datadog` =
           case _      => "2.0.6"
         }
       },
-      addSbtPlugin("com.github.sbt" % "sbt-native-packager" % "1.11.7" % "provided"),
+      addSbtPlugin("com.github.sbt" % "sbt-native-packager" % "1.13.0" % "provided"),
     )
 
 lazy val `zio-opentelemetry-datadog-tracing-provider` =
@@ -59,7 +59,7 @@ lazy val `zio-opentelemetry-datadog-tracing-provider` =
         "dev.zio"         %% "zio"               % "2.1.27" % "provided",
         "dev.zio"         %% "zio-config"        % "4.1.3"  % "provided",
         "dev.zio"         %% "zio-opentelemetry" % "3.1.19",
-        "io.opentelemetry" % "opentelemetry-api" % "1.67.0",
+        "io.opentelemetry" % "opentelemetry-api" % "1.68.0",
       ),
     )
 
