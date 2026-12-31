@@ -57,7 +57,7 @@ lazy val `zio-opentelemetry-datadog-tracing-provider` =
       crossScalaVersions := Seq(scala3),
       libraryDependencies ++= Seq(
         "dev.zio"         %% "zio"               % "2.2.0" % "provided",
-        "dev.zio"         %% "zio-config"        % "4.0.8"  % "provided",
+        "dev.zio"         %% "zio-config"        % "4.0.8" % "provided",
         "dev.zio"         %% "zio-opentelemetry" % "3.1.19",
         "io.opentelemetry" % "opentelemetry-api" % "1.69.1",
       ),
